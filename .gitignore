@@ -1,0 +1,10 @@
+__pycache__/
+.DS_Store
+raw_data/
+processed_data/
+models/
+*.jpg
+*.mp4
+*.mov
+.venv/
+venv*/
